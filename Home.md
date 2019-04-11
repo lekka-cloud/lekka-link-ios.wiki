@@ -2,7 +2,7 @@
 Developer use an endpoint to upload images automatically. This is a use case during testing and and needed to check each possible state of an application. And to make an inventory of the application. If a screen is uploaded to an ScreenID that is already existing replace the image.
 
 # Technical Specifications
-[https://github.com/lekka-cloud/lekka-link-ios/wiki/Technical-requirements](Technical requirements)
+[Technical requirements](https://github.com/lekka-cloud/lekka-link-ios/wiki/Technical-requirements)
 
 **Stretch goal**:
 * Take a screenshot of the entire view including content that is vertically outside of the screen (scrolling)
