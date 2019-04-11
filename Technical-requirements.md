@@ -28,3 +28,8 @@
 ### How I imagine the app-developer might want to use it
 * LLConfig(user, project, security token, mode, targetDimension (optional))
 * LLPush(ScreenID, PreviousScreen ID (optional), customScreenshotEngine (optional))
+
+### Extended functionality
+* Take a screenshot of the entire view including content that is vertically outside of the screen (scrolling)
+* The library should display in-app notification error with text provided by server response
+* Initially show an indicator that any screenshot will be uploaded to Lekka Designs can be found in Figma (https://www.figma.com/file/UjfBv04zr26nX82jkzDDzLpL/Lekka.cloud?node-id=1500%3A5713)
