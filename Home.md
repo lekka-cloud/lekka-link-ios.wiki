@@ -1,40 +1,8 @@
 # Idea 
 Developer use an endpoint to upload images automatically. This is a use case during testing and and needed to check each possible state of an application. And to make an inventory of the application. If a screen is uploaded to an ScreenID that is already existing replace the image.
 
-### App-Developer should be able to define
-
-* Project
-* Project branch (at the moment Lekka does not support this yet)
-* User authentication (at the moment only google authentication works)
-* Host application version
-* Custom Dimension (by default empty -> the server will push it to the default image-dimension)
-* Mode on app start (default is stealth)
-* Replace default iOS screenshot animation (default is no)
-* Screen ID
-* previous screen (optional, to automatically create connection).
-
-### While uploading the image the following data should be transferred
-* Phone Modell
-* Phones ScreenSize
-* Image file
-* Image dimensions
-* Image PixelDensity (based on Phone Modell)
-* User
-* ScreenID
-* Previous Screen ID (later this might be the navigation tree)
-* Language of Image
-* Image Format ??
-* Image orientation
-* Host app version
-* Lekka link version
-
-**Idea is to have**:
-* LKLConfig(user, project, security token, mode, targetDimension (optional))
-* LKLPush(ScreenID, PreviousScreen ID (optional), customScreenshotEngine (optional))
-
 # Technical Specifications
-The public endpoint is https://lekka.cloud/not-complete
-More specifications will follow by Mariusz.
+[https://github.com/lekka-cloud/lekka-link-ios/wiki/Technical-requirements](Technical requirements)
 
 **Stretch goal**:
 * Take a screenshot of the entire view including content that is vertically outside of the screen (scrolling)
