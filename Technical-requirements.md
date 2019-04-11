@@ -1,6 +1,3 @@
-# Technical requirements
-
-
 ### App-Developer should be able to define
 
 * Project
