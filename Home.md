@@ -3,4 +3,5 @@ Developer use an endpoint to upload images automatically. This is a use case dur
 
 # Technical Specifications
 [Technical requirements](https://github.com/lekka-cloud/lekka-link-ios/wiki/Technical-requirements)
+
 [The Lekka API](https://github.com/lekka-cloud/lekka-link-ios/wiki/The-Lekka-API)
