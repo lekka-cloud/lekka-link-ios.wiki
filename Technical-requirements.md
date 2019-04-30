@@ -32,4 +32,4 @@
 ### Extended functionality
 * Take a screenshot of the entire view including content that is vertically outside of the screen (scrolling)
 * The library should display in-app notification error with text provided by server response
-* Initially show an indicator that any screenshot will be uploaded to Lekka Designs can be found in Figma (https://www.figma.com/file/UjfBv04zr26nX82jkzDDzLpL/Lekka.cloud?node-id=1500%3A5713)
+* Initially show an indicator that any screenshot will be uploaded to Lekka Designs can be found in Figma (https://www.figma.com/file/PrApwV8vvpGbMbdvWv6ZXldM/Lekka-iOS?node-id=0%3A1)
